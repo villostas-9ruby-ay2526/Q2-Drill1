@@ -1,0 +1,24 @@
+body {
+
+}
+
+
+.hero-image {
+    background-image: url(file:///C:/Users/Leah%20V.%20Villostas/OneDrive/Desktop/A.Y.%2025-26/ICT%209/Q2/DRILL%201/Heavens_Gate_and_The_Pink_Panther.jpg);
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+
+.hero-text {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  color: white;
+}
+
+
